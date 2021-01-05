@@ -7,7 +7,7 @@ Be sure to have the following build tools installed before proceeding:
 ## Clone the repository
 
 ```bash
-git clone https://github.com/idpass/smartscanner-android-api.git
+git clone https://github.com/idpass/smartscanner-android.git
 ```
 
 ## Build the project
