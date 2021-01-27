@@ -4,4 +4,4 @@
 
 ### Table of Contents
 
-- [Building from source](https://github.com/idpass/smartscanner-android/wiki/Building-from-source)
+- [Building from source](https://github.com/idpass/smartscanner-android-api/wiki/Building-from-source)
